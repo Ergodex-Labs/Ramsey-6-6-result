@@ -1,0 +1,355 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[letterpaper,margin=1in,top=.90in,bottom=.88in]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={Two finite Ramsey bounds from local graph counts},pdfauthor={EDexMath}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\G}{\mathcal G}
+\newcommand{\bb}{\binom}
+\newcommand{\red}{N_R}
+\newcommand{\blu}{N_B}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2.5pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\Large\bfseries Two finite Ramsey bounds from local graph counts\par}
+\vspace{.45em}
+{\large $R(5,6)\le81$\quad and\quad $R(6,6)\le144$\par}
+{\small EDexMath\par}
+\end{center}
+\begin{abstract}
+A coloring that avoids large monochromatic cliques has restricted neighborhoods.
+We count small induced graphs in two ways, first inside those neighborhoods and
+then across the whole coloring. Two lists of rational multipliers put incompatible
+bounds on the same count. The first contradiction excludes 81 vertices. It in turn
+restricts both colors at every vertex of a putative 144-vertex example. We give
+the counting argument, the two numerical comparisons, and a reproducible
+procedure for checking the finite calculations.
+\end{abstract}
+
+\section{The two contradictions}
+Write $\G(s,t;n)$ for graphs on $n$ vertices without a clique of order $s$ or
+an independent set of order $t$. Call edges red and nonedges blue. The assertion
+$R(s,t)\le n$ means exactly that $\G(s,t;n)$ is empty: every larger coloring
+restricts to one on $n$ vertices.
+
+Suppose $G\in\G(s,t;n)$. At any vertex $v$, its red neighbors induce a graph
+in $\G(s-1,t;d)$, where $d$ is its red degree. A red $(s-1)$-clique there would
+extend through $v$, and a blue $t$-clique there would already be forbidden.
+The blue neighbors similarly belong to $\G(s,t-1;n-1-d)$. Consequently
+\begin{equation}\label{degree}
+ n-R(s,t-1)\ \le d\le\ R(s-1,t)-1 .
+\end{equation}
+At order 81 the public bounds $R(4,6)\le41$ and $R(5,5)\le46$ \cite{mr,am46} give
+$35\le d\le40$. Once order 81 has been excluded, color reversal gives
+$R(6,5)\le81$ too. At order 144, \eqref{degree} then gives $63\le d\le80$.
+This is where the first conclusion enters the second proof.
+
+For each order $n$ we construct a vector $x$ of counts, all nonnegative, and
+a rational linear form $L_n(x)$. Double counting and sums of squares give the
+lower bound $\beta_n$. The ranges of the individual counts give the upper
+bound $U_n$. The exact witnesses give the following simpler comparisons.
+\begin{center}
+\begin{tabular}{@{}rccc@{}}\toprule
+$n$ & allowed red degrees & lower bound on $L_n(x)$ & upper bound on $L_n(x)$\\
+\midrule
+81 & $35,\ldots,40$ & $\beta_{81}>10^{-6}$ & $U_{81}=0$\\
+144 & $63,\ldots,80$ & $\beta_{144}>10^{-7}$ & $U_{144}<10^{-12}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{theorem}\label{main}
+Every two-coloring of $K_{81}$ contains a red $K_5$ or a blue $K_6$.
+Every two-coloring of $K_{144}$ contains a monochromatic $K_6$.
+\end{theorem}
+The strict separation in each row proves the theorem as soon as both bounds
+on the same $L_n$ have been justified. Sections 2--4 derive these bounds. The exact rational values appear on page~4.
+
+\newpage
+\section{Counting the same configuration twice}
+Fix $m=7$ at order 81 and $m=8$ at order 144. For every allowed isomorphism
+type $H$ on $m$ vertices, let $p_H$ be the fraction of the $m$-subsets of $G$
+that induce $H$. Thus $\sum_H p_H=1$. Some useful counts involve fewer than
+$m$ vertices. For a function $f$ on graphs of order $q\le m$, we have
+\begin{equation}\label{lift}
+ \sum_{\substack{T\subset V(G)\\ |T|=q}} f(G[T])
+ =
+ \frac{\bb nq}{\bb mq}\sum_H p_H
+ \sum_{\substack{T\subset V(H)\\ |T|=q}} f(H[T]).
+\end{equation}
+Indeed, each $q$-set lies in exactly $\bb{n-q}{m-q}$ of the $m$-sets.
+The function $f$ may itself count choices of distinguished vertices or edges.
+
+Here is a typical equality used by the proof. Let $p_d$ be the fraction of
+vertices of red degree $d$. Choose a root and $r$ of its red neighbors.
+On $r+1$ vertices let $f_r$ count vertices joined to all the others. Then
+\[
+ n\sum_d p_d\bb dr
+ =\frac{\bb n{r+1}}{\bb m{r+1}}\sum_H p_H
+       \sum_{\substack{T\subset V(H)\\ |T|=r+1}} f_r(H[T]).
+\]
+For $r=1$ both sides count each red edge twice. For more detailed information
+one can specify a red edge or a triangle among the neighbors and then choose
+$r$ additional neighbors. In a neighborhood of size $c$, a distinguished
+motif on $j$ vertices has precisely $\bb{c-j}{r}$ such extensions.
+This gives the remaining moment equalities for vertex, pair and triangle roots.
+
+One more identity explains many of the linear rows. In any $c$-vertex region
+let $e,t_3,t_0$ count red edges, red triangles and blue triangles, and let
+$W=\sum_v\bb{d(v)}2$ count red wedges. On a triple with $h$ red edges,
+\[
+ \bb h2=\mathbf1_{h=3}+\mathbf1_{h=0}+h-1 \qquad(0\le h\le3).
+\]
+Summing over triples gives
+$W=t_3+t_0+(c-2)e-\bb c3$. For example, a mixed region adjacent in red to
+$u$ and in blue to $v$ in a $(6,6)$-graph has neither a red nor a blue $K_5$.
+Thus this identity and every earlier inequality for $\G(5,5;c)$ apply there.
+
+The coordinates accompanying the $p_H$ record how often a region has size
+$c$ and how many edges, triangles or wedges it contains, summed over roots
+and divided by binomial coefficients. Their upper bounds come from choosing
+the roles of vertices on the support. For example, the sum of red edges
+over red neighborhoods, divided by $\bb n3$, is at most 3: the root has
+three possible positions. Conditioning on a degree can only decrease it.
+The supplied second implementation checks every equality and upper bound by
+enumerating roots and motifs directly in each $H$.
+
+At order 144 both $G$ and its complement obey every graph inequality being
+used. Average their entire count vectors, including their local coordinates.
+In the averaged vector, $p_H=p_{\bar H}$. For an orbit $o$ store its total
+$X_o$ and substitute $p_H=X_o/|o|$ for $H\in o$. Of 12,170 types, ten
+are self-complementary. The remaining 12,160 form pairs, giving 6,090 orbit
+coordinates. This uses color symmetry even for a coloring that is
+nonisomorphic to its complement.
+
+\newpage
+\section{Where the inequalities come from}
+\paragraph{Local linear bounds.}
+Each local bound has the form $a e+b t_3+c t_0\le h$ for one graph class
+and order. To transfer it to a larger graph, apply it in each region of
+the specified type and sum over roots. The right side becomes $h$ times the
+number of such regions. To establish a new bound of the same form, take a
+certified linear combination of previously established rows. An upper bound
+on an integer expression may be rounded down. A preliminary calculation on
+a middle range of edge counts is completed by taking the maximum over that
+range and the omitted, publicly enumerated extreme slices.
+
+Some extreme neighborhoods cannot occur together. Here is the largest
+such test. In $G\in\G(5,5;n)$, $n\ge37$, mark a vertex if its red neighborhood
+has 24 vertices and satisfies
+\[
+                 e\ge127\quad\hbox{or}\quad 11e+t_0\ge1690 .
+\]
+There are 5,129 possible neighborhood types in the public census. Suppose two
+marked vertices $u,v$ are adjacent. In the copy of $\red(u)$ distinguish $v$,
+and in the copy of $\red(v)$ distinguish $u$. Their common red neighbors
+must match by an isomorphism of the two induced overlaps. For each such
+identification, fix the two neighborhoods and assign the remaining colors.
+A branch stops as soon as it forces a forbidden clique. If the union alone
+has a surviving completion, the program checks that its size is below 37
+and tries one further vertex. Every ambient graph with at least 37 vertices
+and this pair would induce one of the tested configurations. All fail.
+The marked vertices therefore form a blue clique and there are at most four.
+In particular there are at most four with $e\ge128$. This last conclusion
+costs no second search. The other gluing classes are specified on page~\pageref{appendix}.
+
+\paragraph{Local squares.}
+Choose an ordered root of a given type and let $v_i$ count its extensions of
+type $i$. For a nonnegative weight $w$ and any vector $z$,
+\begin{equation}\label{squares}
+ z^TMz=\sum_{\text{roots }\phi}w(\phi)\Big(\sum_i z_i v_i(\phi)\Big)^2\ge0.
+\end{equation}
+Thus $M$ is positive semidefinite. Normalizing by a positive binomial
+coefficient preserves this property. In the product $v_i v_j$ the two
+extensions can overlap. Partition the choices by their \emph{actual} support,
+including coincident exterior vertices, and apply \eqref{lift} at each order.
+The weights used here have support small enough for every term to fit on
+$m$ vertices. Each entry of $M$ is therefore a linear expression in
+the pattern densities at the stated, finite $n$.
+
+Two examples explain the more unusual weights at 144. For a red triangle
+let $c$ count its common red neighbors. These avoid a red $K_3$ and a blue
+$K_6$, so $c\le17$. The weight $(17-c)(c-13)(c-14)$ is nonnegative:
+an integer cannot lie strictly between 13 and 14. For a red $K_5$, group
+exterior vertices by the unique clique vertex $i$ they miss in red. Two
+vertices in that group cannot be joined in red, since the other four clique
+vertices would complete a $K_6$. With $i$ they form a blue clique, so the
+group has at most four members. These two arguments turn restrictions on
+cliques into polynomial weights in \eqref{squares}.
+
+\newpage
+\section{The rational certificate}
+Write the counting equations as $Ax=b$, the linear inequalities as $Cx\le d$,
+and the matrices from \eqref{squares} as
+$F_k(x)=F_{k0}+\sum_j x_j F_{kj}\succeq0$. The remaining restrictions
+are $0\le x_j\le u_j$. For symmetric matrices write
+$\langle Z,F\rangle=\sum_{ij}Z_{ij}F_{ij}$.
+\begin{lemma}\label{dual}
+Given rational $y$, nonnegative rational $\lambda$ and matrices $Z_k\succeq0$, set
+\begin{align*}
+ a_j &=(A^Ty-C^T\lambda)_j+\sum_k\langle Z_k,F_{kj}\rangle,\\
+ \beta &= y^Tb-\lambda^Td-\sum_k\langle Z_k,F_{k0}\rangle,
+ & U&=\sum_{j:a_j>0}a_j u_j .
+\end{align*}
+Every admissible graph satisfies $\beta\le a^Tx\le U$.
+\end{lemma}
+\begin{proof}
+Subtraction gives $a^Tx-\beta=\lambda^T(d-Cx)+\sum_k\langle Z_k,F_k(x)\rangle$.
+Each matrix term is a sum of nonnegative expressions $w v^T Z_k v$ by
+\eqref{squares}, with the same positive normalization. For the upper bound,
+each positive coefficient contributes at most $a_j u_j$ and each negative
+coefficient contributes at most zero.
+\end{proof}
+
+Here $L_n(x)=a^Tx$. The archive gives every multiplier and every matrix as
+integers or rational numbers. The two headline models have the following sizes.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+ & $n=81$ & $n=144$\\\midrule
+pattern coordinates $+$ local coordinates & $979+743$ & $6{,}090+1{,}104$\\
+counting equalities / with nonzero multiplier & $308/308$ & $401/280$\\
+linear inequalities with positive multiplier & 185 & 624\\
+positive semidefinite matrices & 87 & 233\\\bottomrule
+\end{tabular}
+\end{center}
+The exact values giving the comparisons on page 1 are
+\begin{align*}
+ \beta_{81} &= \frac{1437226358112449149916958531}{665665000000000000000000000000000},
+ &U_{81}&=0,\\[.4em]
+ \beta_{144} &= \frac{5984714930496166891768480817316823133}
+      {40977977096875000000000000000000000000000000},\\[.4em]
+ U_{144} &= \frac{31592433925129868587}{877818517375800000000000000000000}.
+\end{align*}
+These comparisons, by Lemma~\ref{dual}, prove Theorem~\ref{main} in the
+order stated. At order 81, 1,721 coefficients are negative and one is zero, so $U_{81}=0$
+follows from nonnegativity alone. At order 144, only 325 coefficients are
+positive. Summing their box contributions gives the displayed $U_{144}$.
+
+For reproducibility, a matrix witness either factors exactly as $LDL^T$
+with $D\ge0$ diagonal, or as $BB^T+E$ with $B$ rational and $E$
+symmetric diagonally dominant with nonnegative diagonal. In the latter case,
+each off-diagonal entry $E_{ij}$ contributes the nonnegative square
+$|E_{ij}|(z_i+\operatorname{sgn}(E_{ij})z_j)^2$ to $z^TEz$. The remaining
+diagonal coefficients are $E_{ii}-\sum_{j\ne i}|E_{ij}|\ge0$.
+This gives an integer or rational test for every matrix. None of the
+verification steps requires optimizing a linear or semidefinite program.
+
+\newpage
+\section{The finite calculation}\label{appendix}
+\paragraph{Public inputs.}
+Along with $R(2,t)=t$ and color reversal, the starting upper bounds are
+\[
+\begin{array}{c|rrrrrrrr}
+(s,t)&(3,3)&(3,4)&(3,5)&(3,6)&(4,4)&(4,5)&(4,6)&(5,5)\\
+\hline R(s,t)\le&6&9&14&18&18&25&41&46.
+\end{array}
+\]
+The small graph censuses in \cite{data}, the order-24 $(4,5)$ census
+\cite{am48}, and the extreme edge slices and extremal edge table of
+\cite{am46} supply the other public inputs. In the latter table the minimum
+for 19 vertices is 57. The order-24 list has 352,366 isomorphism classes.
+Checking that each member avoids the two cliques establishes membership.
+Coverage of all classes in the indicated ranges is the published census
+result. The archive includes the graph files themselves and a command to
+compare them byte for byte with the public distribution after decompression.
+
+\paragraph{Gluing specifications.}
+Write $k:S$ for a neighborhood of order $k$ with edge count in $S$.
+For blue neighborhoods below, edges are counted in the original red graph.
+The symbol $\star$ denotes the two-part order-24 condition on page 3.
+The red tests also apply after reversing both colors.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+ambient class & neighborhood & allowed orders and edge counts & cap\\\midrule
+$(4,6)$, all $n$ & blue & $24:\le117$ or $23:\{101,102\}$ &3\\
+$(4,6)$, $n=40$ & blue & $24:\le119$, $23:\{101,102\}$ or $22:\{88,89\}$ &3\\
+$(5,5)$, $n\ge37$ & red & $24:\star$ &4\\
+$(5,5)$, $n\ge37$ & red & $24:\ge128$ (by inclusion) &4\\
+$(5,5)$, $n\ge37$ & red & $23:\ge121$ &4\\\bottomrule
+\end{tabular}
+\end{center}
+The edge thresholds 129 and 130 used for smaller marked families also follow from $\star$. For the first two rows the marked vertices form a red clique. Their cap is
+three because the ambient graph avoids a red $K_4$. The source files named
+\file{src/verify_gluing_*.cpp} implement the four searches, including the
+degree restrictions at order 40 and checks of the overlap isomorphisms.
+
+\paragraph{Order of verification.}
+First test each active small-graph inequality on its complete local class,
+and establish the gluing caps. Generate the allowed patterns by adjoining
+one vertex in every possible way and reducing by isomorphism. In successive
+rounds, transport certified bounds into neighborhoods, check the next
+rational linear or matrix witness, then register its conclusion. The archive
+contains 8,321 distinct LP conclusions in their respective domains and
+89 auxiliary SDP witnesses. For instance, the order-eight witnesses give
+red edge upper bounds $274,285,296,306,316,323$ on $\G(4,6;n)$ for
+$n=35,\ldots,40$. The order-81 witness uses previously established bounds on
+$(4,6)$ and $(5,5)$. After it succeeds, further $(5,6)$ edge and triangle
+bounds are available for the order-144 witness. The verification starts
+without an upper bound on either target family. The manifest records the
+precise order, and a row can use a new bound only after the corresponding
+check has succeeded.
+
+\newpage
+\paragraph{Inventory at order 144.}
+Of the 624 active inequalities, 559 describe neighborhood edge and triangle
+counts and 65 apply a small-graph inequality to a region cut out by a root.
+For the latter, 18 concern the common red neighbors of a triangle. The
+remaining 47 involve a red clique and a disjoint blue clique; a vertex
+outside them must have the specified color to each. If those cliques have
+orders $p,q$, their common region avoids a red $K_{6-p}$ and a blue
+$K_{6-q}$. Cross-colors between the two cliques only subdivide this case.
+The eight groups of matrices are all instances of \eqref{squares}.
+\begin{center}\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}\toprule
+root or weight & blocks & root or weight & blocks\\\midrule
+unweighted flag counts &106 & near-clique exterior classes &13\\
+vertex and pair weights &11 & two-vertex extensions &15\\
+common-neighborhood weights &20 & opposite-color exterior classes &9\\
+larger roots and size weights &42 & symmetry and integer weights &17\\\bottomrule
+\end{tabular}
+\end{center}
+An independent subset-inversion check covers all 340,760 pattern coefficients
+of the 13 near-clique, nine opposite-color and six cubic or quartic blocks.
+The local formulas appear in \file{model-specification.md}.
+The witness data are in \file{certs/headline/}. The matrix code is in \file{lib/r66_m8_comp_audit.py}.
+
+\paragraph{Referee's checks.}
+From the extracted directory, on Linux with Python 3.10+ and a C++17
+compiler, run
+\begin{center}\file{python3 verify.py full --workers 16}\end{center}
+This rebuilds the graph rows, the square coefficients and their contractions,
+checks the prerequisites in order, and compares both resulting transcripts
+with the distributed ones. A shorter check is \file{python3 verify.py quick}.
+It uses the already contracted matrix coefficients and checks every dual
+matrix, linear contribution, coordinate and final comparison. It omits the
+derivation of those coefficients from graphs.
+
+The tables in \file{certs/replay/} record the integer coefficient of each
+coordinate after clearing denominators. The verifier compares every coefficient
+with the rational dual and sums the contribution at the maximizing endpoint
+of its coordinate interval. This gives the exact upper bounds on page~4.
+The full replay also checks the gluing searches and the expansions in
+\eqref{squares}, starting with the published inputs on page~5.
+
+\begin{thebibliography}{4}\small\setlength\itemsep{0pt}
+\bibitem{mr} B. D. McKay and S. P. Radziszowski, \emph{Subgraph counting
+identities and Ramsey numbers}, J. Combin. Theory Ser. B 69 (1997), 193--209.
+\href{https://www.sciencedirect.com/science/article/pii/S0095895696917414}{Publisher.}
+\bibitem{data} B. D. McKay, \emph{Combinatorial data: Ramsey graphs}.
+\href{https://users.cecs.anu.edu.au/~bdm/data/ramsey.html}{Catalogues and provenance.}
+\bibitem{am48} V. Angeltveit and B. D. McKay, \emph{$R(5,5)\le48$},
+J. Graph Theory 89 (2018), 5--13.
+\href{https://doi.org/10.1002/jgt.22235}{Publisher.}
+\bibitem{am46} V. Angeltveit and B. D. McKay, \emph{$R(5,5)\le46$},
+J. Graph Theory 112 (2026), 198--208, especially Appendix A, Table 1.
+\href{https://doi.org/10.1002/jgt.70029}{Publisher.}
+\href{https://arxiv.org/abs/2409.15709v2}{Open version.}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,5 @@
+# Store every file as the exact bytes on disk. Do not use Git LFS or rewrite line endings.
+* -text
+*.gz binary
+*.g6 binary
+*.pdf binary

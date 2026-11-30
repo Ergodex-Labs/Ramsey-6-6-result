@@ -1,0 +1,753 @@
+{
+  "metadata": {
+    "description": "Verified exact-provenance Ramsey feeder bounds e(s,t,n) and E(s,t,n)",
+    "conventions": "R(s,t,n)-graph has n vertices, no K_s (red), no independent set I_t (blue). e=min edges, E=max edges. Symmetry: e(t,s,n) = C(n,2) - E(s,t,n).",
+    "strict_policy": "Published theorems and verified complete catalogs ONLY. No unpublished personal communications assumed as axioms."
+  },
+  "ramsey_upper": {
+    "2,2": {
+      "upper": 2,
+      "exact": true,
+      "cite": "Trivial"
+    },
+    "2,3": {
+      "upper": 3,
+      "exact": true,
+      "cite": "Trivial"
+    },
+    "2,4": {
+      "upper": 4,
+      "exact": true,
+      "cite": "Trivial"
+    },
+    "2,5": {
+      "upper": 5,
+      "exact": true,
+      "cite": "Trivial"
+    },
+    "2,6": {
+      "upper": 6,
+      "exact": true,
+      "cite": "Trivial"
+    },
+    "3,3": {
+      "upper": 6,
+      "exact": true,
+      "cite": "Greenwood-Gleason 1955"
+    },
+    "3,4": {
+      "upper": 9,
+      "exact": true,
+      "cite": "Greenwood-Gleason 1955"
+    },
+    "3,5": {
+      "upper": 14,
+      "exact": true,
+      "cite": "Greenwood-Gleason 1955"
+    },
+    "3,6": {
+      "upper": 18,
+      "exact": true,
+      "cite": "Kery 1964; Cariolaro 2007"
+    },
+    "4,4": {
+      "upper": 18,
+      "exact": true,
+      "cite": "Greenwood-Gleason 1955"
+    },
+    "4,5": {
+      "upper": 25,
+      "exact": true,
+      "cite": "McKay-Radziszowski 1995 (JGT 19:309-322)"
+    },
+    "5,5": {
+      "upper": 46,
+      "exact": false,
+      "cite": "Angeltveit-McKay (arXiv:2409.15709v2, September 2025)"
+    }
+  },
+  "edge_bounds": {
+    "2,2": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      }
+    },
+    "2,3": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "2": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      }
+    },
+    "2,4": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "2": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "3": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      }
+    },
+    "2,5": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "2": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "3": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "4": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      }
+    },
+    "2,6": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "2": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "3": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "4": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      },
+      "5": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Trivial: no K_2 means 0 edges"
+      }
+    },
+    "3,3": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Elementary / exact enumeration of R(3,3,n)"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Elementary / exact enumeration of R(3,3,n)"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "Elementary / exact enumeration of R(3,3,n)"
+      },
+      "3": {
+        "e": 0,
+        "E": 2,
+        "exact": false,
+        "cite": "Conservative interval. Exact enumeration gives [1, 2]."
+      },
+      "4": {
+        "e": 1,
+        "E": 4,
+        "exact": false,
+        "cite": "Conservative interval. Exact enumeration gives [2, 4]."
+      },
+      "5": {
+        "e": 5,
+        "E": 5,
+        "exact": true,
+        "cite": "Elementary / exact enumeration of R(3,3,n)"
+      }
+    },
+    "3,4": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "3": {
+        "e": 0,
+        "E": 2,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "4": {
+        "e": 1,
+        "E": 4,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "5": {
+        "e": 2,
+        "E": 6,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "6": {
+        "e": 3,
+        "E": 9,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "7": {
+        "e": 6,
+        "E": 10,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "8": {
+        "e": 10,
+        "E": 12,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r34_*.g6 (verified from bundled raw catalog in Stage 1)"
+      }
+    },
+    "3,5": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "3": {
+        "e": 0,
+        "E": 2,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "4": {
+        "e": 0,
+        "E": 4,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "5": {
+        "e": 1,
+        "E": 6,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "6": {
+        "e": 2,
+        "E": 9,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "7": {
+        "e": 3,
+        "E": 12,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "8": {
+        "e": 4,
+        "E": 16,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "9": {
+        "e": 7,
+        "E": 17,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "10": {
+        "e": 10,
+        "E": 20,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "11": {
+        "e": 15,
+        "E": 22,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "12": {
+        "e": 20,
+        "E": 24,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "13": {
+        "e": 26,
+        "E": 26,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r35_*.g6 (verified from bundled raw catalog in Stage 1)"
+      }
+    },
+    "3,6": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "3": {
+        "e": 0,
+        "E": 2,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "4": {
+        "e": 0,
+        "E": 4,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "5": {
+        "e": 0,
+        "E": 6,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "6": {
+        "e": 1,
+        "E": 9,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "7": {
+        "e": 2,
+        "E": 12,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "8": {
+        "e": 3,
+        "E": 16,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "9": {
+        "e": 4,
+        "E": 20,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "10": {
+        "e": 5,
+        "E": 25,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "11": {
+        "e": 8,
+        "E": 26,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "12": {
+        "e": 11,
+        "E": 29,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "13": {
+        "e": 15,
+        "E": 32,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "14": {
+        "e": 20,
+        "E": 35,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "15": {
+        "e": 25,
+        "E": 37,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "16": {
+        "e": 32,
+        "E": 40,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "17": {
+        "e": 40,
+        "E": 42,
+        "exact": true,
+        "cite": "Radziszowski-Kreher 1988 [RaK2]; McKay complete catalog r36_*.g6 (verified from bundled raw catalog in Stage 1)"
+      }
+    },
+    "4,4": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "3": {
+        "e": 0,
+        "E": 3,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "4": {
+        "e": 1,
+        "E": 5,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "5": {
+        "e": 2,
+        "E": 8,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "6": {
+        "e": 3,
+        "E": 12,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "7": {
+        "e": 5,
+        "E": 16,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "8": {
+        "e": 7,
+        "E": 21,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "9": {
+        "e": 9,
+        "E": 27,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "10": {
+        "e": 14,
+        "E": 31,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "11": {
+        "e": 19,
+        "E": 36,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "12": {
+        "e": 26,
+        "E": 40,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "13": {
+        "e": 33,
+        "E": 45,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "14": {
+        "e": 41,
+        "E": 50,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "15": {
+        "e": 50,
+        "E": 55,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "16": {
+        "e": 60,
+        "E": 60,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      },
+      "17": {
+        "e": 68,
+        "E": 68,
+        "exact": true,
+        "cite": "McKay-Radziszowski 1992 [MR2]; McKay complete catalog r44_*.g6 (verified from bundled raw catalog in Stage 1)"
+      }
+    },
+    "4,5": {
+      "0": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "1": {
+        "e": 0,
+        "E": 0,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "2": {
+        "e": 0,
+        "E": 1,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "3": {
+        "e": 0,
+        "E": 3,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "4": {
+        "e": 0,
+        "E": 5,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "5": {
+        "e": 1,
+        "E": 8,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "6": {
+        "e": 2,
+        "E": 12,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "7": {
+        "e": 3,
+        "E": 16,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "8": {
+        "e": 4,
+        "E": 21,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "9": {
+        "e": 6,
+        "E": 27,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "10": {
+        "e": 8,
+        "E": 33,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "11": {
+        "e": 10,
+        "E": 40,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "12": {
+        "e": 12,
+        "E": 48,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "13": {
+        "e": 17,
+        "E": 53,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "14": {
+        "e": 22,
+        "E": 60,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "15": {
+        "e": 27,
+        "E": 66,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "16": {
+        "e": 32,
+        "E": 72,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "17": {
+        "e": 41,
+        "E": 79,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "18": {
+        "e": 50,
+        "E": 85,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "19": {
+        "e": 57,
+        "E": 92,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "20": {
+        "e": 68,
+        "E": 100,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "21": {
+        "e": 77,
+        "E": 107,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "22": {
+        "e": 88,
+        "E": 114,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "23": {
+        "e": 101,
+        "E": 122,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      },
+      "24": {
+        "e": 116,
+        "E": 132,
+        "exact": true,
+        "cite": "Angeltveit-McKay 2025/2026 (arXiv:2409.15709 Table 1, arXiv:2409.15709v2 (September 2025)), updating McKay-Radziszowski 1995 [MR4]"
+      }
+    }
+  }
+}
