@@ -6,7 +6,7 @@ We also get an improved bound R(5,6) <= 81 as an intermediate step.
 
 We believe this result should cause major updates in terms of what agent swarms, pointed at the right problems, can do in the hands of people, given some ability and taste, even without access to internal models, large swarms, and insider access at frontier labs. Despite massive movements in other areas of math over 2026, Ramsey numbers R(n,k) for n,k <= 10 have moved relatively sluggishly, and generally not by as large a number - efforts by GDM in early April 2026 moved well known R values by only 1-3 points. We believe this points to major AI capabilities overhangs.
 
-The above text was human written, and every other piece of content in the repo was AI generated.
+We would like to cite and highlight the work of Brosch and Polak which is in a related vein. The above text was human written, and every other piece of content in the repo was AI generated.
 
 # Two finite Ramsey bounds
 
